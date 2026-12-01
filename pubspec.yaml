@@ -1,0 +1,58 @@
+name: ai_studio
+description: "手机直连大模型的教学示例：拍张照看看里面有什么、说段话做一首曲子、上传照片改一改。"
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.6.0
+  image_picker: ^1.2.1
+  shared_preferences: ^2.5.3
+  just_audio: ^0.10.6
+  flutter_markdown: ^0.7.7+1
+  package_info_plus: ^8.0.0
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  integration_test:
+    sdk: flutter
+  path_provider: ^2.1.6
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.8
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/app_icon.png
+    - assets/demo/classroom.jpg
+    - assets/demo/cover.jpg
+
+# 一条命令生成两个平台的启动图标：dart run flutter_launcher_icons
+flutter_launcher_icons:
+  image_path: "assets/icon/app_icon.png"
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  adaptive_icon_background: "#0F8B8D"
+  adaptive_icon_foreground: "assets/icon/app_icon_foreground.png"
+
+# 一条命令生成启动屏：dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#F6F5F1"
+  color_dark: "#141516"
+  image: "assets/splash/light.png"
+  image_dark: "assets/splash/dark.png"
+  android_gravity: center
+  ios_content_mode: center
+  android_12:
+    color: "#F6F5F1"
+    color_dark: "#141516"
+    image: "assets/splash/light.png"
+    image_dark: "assets/splash/dark.png"

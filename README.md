@@ -6,54 +6,34 @@
 
 ## 界面预览
 
-<p align="center">
-  <img src="screenshots/ios_02_home.png" width="230" alt="iOS 首页"/>
-  &nbsp;
-  <img src="screenshots/ios_03_vision.png" width="230" alt="iOS 看照片"/>
-  &nbsp;
-  <img src="screenshots/ios_04_vision_result.png" width="230" alt="iOS 看照片结果"/>
-  <br/>
-  <em>iOS</em>
-</p>
+<table>
+<tr><td width="33%" align="center"><img src="screenshots/ios_02_home.png?v=2" width="100%" alt="iOS 首页" /></td><td width="33%" align="center"><img src="screenshots/ios_03_vision.png?v=2" width="100%" alt="iOS 看照片" /></td><td width="33%" align="center"><img src="screenshots/ios_04_vision_result.png?v=2" width="100%" alt="iOS 看照片结果" /></td></tr>
+<tr><td colspan="3" align="center"><em>iOS</em></td></tr>
+</table>
 
-<p align="center">
-  <img src="screenshots/ios_05_music_result.png" width="230" alt="iOS 做首歌"/>
-  &nbsp;
-  <img src="screenshots/ios_06_edit.png" width="230" alt="iOS 改照片"/>
-  &nbsp;
-  <img src="screenshots/ios_07_settings.png" width="230" alt="iOS 设置"/>
-  <br/>
-  <em>iOS</em>
-</p>
+<table>
+<tr><td width="33%" align="center"><img src="screenshots/ios_05_music_result.png?v=2" width="100%" alt="iOS 做首歌" /></td><td width="33%" align="center"><img src="screenshots/ios_06_edit.png?v=2" width="100%" alt="iOS 改照片" /></td><td width="33%" align="center"><img src="screenshots/ios_07_settings.png?v=2" width="100%" alt="iOS 设置" /></td></tr>
+<tr><td colspan="3" align="center"><em>iOS</em></td></tr>
+</table>
 
-<p align="center">
-  <img src="screenshots/ios_08_about.png" width="230" alt="iOS 关于"/>
-  &nbsp;
-  <img src="screenshots/ios_01_onboarding.png" width="230" alt="iOS 首次启动引导"/>
-  <br/>
-  <em>iOS：关于页 · 首次启动引导</em>
-</p>
+<table>
+<tr><td width="50%" align="center"><img src="screenshots/ios_08_about.png?v=2" width="100%" alt="iOS 关于" /></td><td width="50%" align="center"><img src="screenshots/ios_01_onboarding.png?v=2" width="100%" alt="iOS 首次启动引导" /></td></tr>
+<tr><td colspan="2" align="center"><em>iOS：关于页 · 首次启动引导</em></td></tr>
+</table>
 
-<p align="center">
-  <img src="screenshots/android_01_home.png" width="230" alt="Android 首页"/>
-  &nbsp;
-  <img src="screenshots/android_02_vision.png" width="230" alt="Android 看照片"/>
-  &nbsp;
-  <img src="screenshots/android_02_music.png" width="230" alt="Android 做首歌"/>
-  &nbsp;
-  <img src="screenshots/android_04_settings.png" width="230" alt="Android 设置"/>
-  <br/>
-  <em>Android（模拟器截图）</em>
-</p>
+<table>
+<tr><td width="25%" align="center"><img src="screenshots/android_01_home.png?v=2" width="100%" alt="Android 首页" /></td><td width="25%" align="center"><img src="screenshots/android_02_vision.png?v=2" width="100%" alt="Android 看照片" /></td><td width="25%" align="center"><img src="screenshots/android_02_music.png?v=2" width="100%" alt="Android 做首歌" /></td><td width="25%" align="center"><img src="screenshots/android_04_settings.png?v=2" width="100%" alt="Android 设置" /></td></tr>
+<tr><td colspan="4" align="center"><em>Android（模拟器截图）</em></td></tr>
+</table>
 
 ## 下载安装
 
 - **iOS**：未上架 App Store，源代码在库，自己用 Xcode 签名安装
 - **Android**：扫码或从 [Releases](https://github.com/thiswind/ai_studio/releases/latest) 下载 APK 安装
 
-<p align="center">
-  <img src="screenshots/download_qr.png" width="220" alt="Android 版下载二维码" title="扫码下载 Android 版"/>
-</p>
+<table>
+<tr><td width="25%" align="center"><img src="screenshots/download_qr.png" width="100%" alt="Android 版下载二维码" /></td></tr>
+</table>
 
 扫码后若微信拦截下载，请点右上角菜单 →「在浏览器打开」，浏览器下载后点击安装（需允许安装未知来源应用）。
 

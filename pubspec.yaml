@@ -1,7 +1,7 @@
 name: ai_studio
 description: "手机直连大模型的教学示例：拍张照看看里面有什么、说段话做一首曲子、上传照片改一改。"
 publish_to: 'none'
-version: 1.1.0+2
+version: 1.2.0+3
 
 environment:
   sdk: ^3.13.7
@@ -32,6 +32,7 @@ flutter:
   assets:
     - assets/icon/app_icon.png
     - assets/demo/classroom.jpg
+    - assets/demo/classroom_starry.jpg
     - assets/demo/cover.jpg
 
 # 一条命令生成两个平台的启动图标：dart run flutter_launcher_icons

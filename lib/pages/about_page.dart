@@ -103,6 +103,21 @@ class _AboutPageState extends State<AboutPage> {
             ),
           ),
           gap24,
+          const SectionLabel('隐私'),
+          gap8,
+          Panel(
+            padding: const EdgeInsets.all(16),
+            child: Text(
+              '· 不需要注册账号，App 里没有广告、统计或第三方追踪 SDK。\n'
+              '· 你填的 API Key、接口地址只保存在这台手机的本地存储里，不会发给我们，也不会离开手机——它只在你点按钮时直接发给你自己选的接口服务商。\n'
+              '· 照片只在处理时发送给你选的接口服务商，App 不保留副本。\n'
+              '· 相机与相册权限只用于拍照片和选照片。\n'
+              '· 完整隐私政策见仓库 README 的「隐私政策」链接。\n'
+              '· 联系我们：thiswind@vip.qq.com',
+              style: TextStyle(fontSize: 13, height: 1.6, color: p.inkSoft),
+            ),
+          ),
+          gap24,
           Text(
             '这是一个教学示例：演示怎样在 Flutter 里直接调用大模型接口，'
             '不经过自己的服务器。密钥只存在你自己的手机上。',

@@ -7,41 +7,41 @@
 ## 界面预览
 
 <p align="center">
-  <img src="screenshots/ios_02_home.png" width="240" alt="iOS 首页"/>
+  <img src="screenshots/ios_02_home.png" width="230" alt="iOS 首页"/>
   &nbsp;
-  <img src="screenshots/ios_03_vision.png" width="240" alt="iOS 看照片"/>
+  <img src="screenshots/ios_03_vision.png" width="230" alt="iOS 看照片"/>
   &nbsp;
-  <img src="screenshots/ios_04_vision_result.png" width="240" alt="iOS 看照片结果"/>
+  <img src="screenshots/ios_04_vision_result.png" width="230" alt="iOS 看照片结果"/>
   <br/>
   <em>iOS</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/ios_05_music_result.png" width="240" alt="iOS 做首歌"/>
+  <img src="screenshots/ios_05_music_result.png" width="230" alt="iOS 做首歌"/>
   &nbsp;
-  <img src="screenshots/ios_06_edit.png" width="240" alt="iOS 改照片"/>
+  <img src="screenshots/ios_06_edit.png" width="230" alt="iOS 改照片"/>
   &nbsp;
-  <img src="screenshots/ios_07_settings.png" width="240" alt="iOS 设置"/>
+  <img src="screenshots/ios_07_settings.png" width="230" alt="iOS 设置"/>
   <br/>
   <em>iOS</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/ios_08_about.png" width="240" alt="iOS 关于"/>
+  <img src="screenshots/ios_08_about.png" width="230" alt="iOS 关于"/>
   &nbsp;
-  <img src="screenshots/ios_01_onboarding.png" width="240" alt="iOS 首次启动引导"/>
+  <img src="screenshots/ios_01_onboarding.png" width="230" alt="iOS 首次启动引导"/>
   <br/>
   <em>iOS：关于页 · 首次启动引导</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/android_01_home.png" width="240" alt="Android 首页"/>
+  <img src="screenshots/android_01_home.png" width="230" alt="Android 首页"/>
   &nbsp;
-  <img src="screenshots/android_02_vision.png" width="240" alt="Android 看照片"/>
+  <img src="screenshots/android_02_vision.png" width="230" alt="Android 看照片"/>
   &nbsp;
-  <img src="screenshots/android_02_music.png" width="240" alt="Android 做首歌"/>
+  <img src="screenshots/android_02_music.png" width="230" alt="Android 做首歌"/>
   &nbsp;
-  <img src="screenshots/android_04_settings.png" width="240" alt="Android 设置"/>
+  <img src="screenshots/android_04_settings.png" width="230" alt="Android 设置"/>
   <br/>
   <em>Android（模拟器截图）</em>
 </p>

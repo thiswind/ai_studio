@@ -28,7 +28,7 @@
 
 ## 下载安装
 
-- **iOS**：未上架 App Store，源代码在库，自己用 Xcode 签名安装
+- **iOS**：已上架 App Store，[App Store 页面](https://apps.apple.com/hk/app/id6841848292)（港澳台及其他国家/地区可下载；因需先完成安全评估，中国大陆区暂未上架）
 - **Android**：扫码或从 [Releases](https://github.com/thiswind/ai_studio/releases/latest) 下载 APK 安装
 
 <table>
@@ -51,9 +51,11 @@
 |:--|:--|:--|
 | 看照片 | 一次请求拿结果 | 支持图片输入的多模态对话模型 |
 | 改照片 | 一次请求拿结果（回答里带图） | 支持图像输出的对话模型 |
-| 做首歌 | 提交 → 轮询 → 取结果 | 作曲模型（Suno 风格接口） |
+| 做首歌 | 提交 → 轮询 → 取结果 | 作曲模型（Suno） |
 
-接口地址、API Key、模型 ID 三样在设置页填，存在手机本地。出厂预填的是课堂演示用的站点（[apinexus.pro](https://apinexus.pro)，OpenAI 兼容格式），换别家只改这三样，代码不动。
+**设置页为什么只有「看照片 / 改照片」两个模型 ID，做首歌不用填？** 看和改走的是 OpenAI 兼容的对话接口（`/v1/chat/completions`）——这类接口一个入口对接几百个模型，必须指名用哪个（多模态理解选 `gemini-3.5-flash`，图像生成选 `gemini-3.1-flash-image`）。做首歌不一样：它走站点专用的 Suno 接口（`/suno/submit/music` 提交任务、`/suno/fetch/{任务号}` 轮询进度），这个接口本身就是作曲模型 Suno，没有别的可选，版本（`chirp-v6`）直接写死在请求体里。所以作曲不需要填模型 ID，接口地址和 API Key 复用同一个。
+
+接口地址、API Key、模型 ID 在设置页填，存在手机本地。出厂预填的是课堂演示用的站点（[apinexus.pro](https://apinexus.pro)，OpenAI 兼容格式 + Suno 中转），换别家只改这几样，代码不动。
 
 ## 开发
 

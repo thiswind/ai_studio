@@ -28,7 +28,7 @@
 
 ## 下载安装
 
-- **iOS**：已上架 App Store，[App Store 页面](https://apps.apple.com/hk/app/id6841848292)（港澳台及其他国家/地区可下载；因需先完成安全评估，中国大陆区暂未上架）
+- **iOS**：[App Store](https://apps.apple.com/us/app/id6841848292)（看唱改）
 - **Android**：扫码或从 [Releases](https://github.com/thiswind/ai_studio/releases/latest) 下载 APK 安装
 
 <table>
